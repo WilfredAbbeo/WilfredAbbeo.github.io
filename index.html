@@ -59,7 +59,7 @@ header.nav{box-shadow:0 2px 14px rgba(20,33,61,.08)}nav.links a{font-weight:600}
 .project-card{border-radius:16px}.project-link{border:1.5px solid var(--blue);border-radius:8px;padding:4px 12px;align-self:flex-start}
 #experience .job{grid-template-columns:200px 1fr}.job>div:last-child{border-left:3px solid var(--gold);padding-left:22px}
 .skill-panel{border-top:4px solid var(--blue)}
-@media(min-width:900px){.project-card:last-child{grid-column:1/-1;order:-1}.project-card:not(:last-child):nth-child(3){grid-column:1/-1}}
+@media(min-width:900px){}
 @media(max-width:720px){#experience .job{grid-template-columns:1fr}.hero{padding:48px 0}}
 @media(prefers-reduced-motion:reduce){.shot .project-shot{transition:none}}
 .facts{margin-top:-34px;position:relative}.facts .wrap{max-width:992px}
@@ -79,6 +79,10 @@ header.nav{box-shadow:0 2px 14px rgba(20,33,61,.08)}nav.links a{font-weight:600}
 .project-card{background-image:radial-gradient(320px at var(--x,-400px) var(--y,-400px),rgba(31,79,216,.13),transparent 70%)}
 .photo-frame img{animation:glow 3s ease-in-out infinite}@keyframes glow{50%{box-shadow:0 0 0 18px rgba(242,169,0,.15)}}
 @media(prefers-reduced-motion:reduce){.photo-frame img{animation:none}}
+.project-links{margin-top:14px}@media(min-width:900px){.project-card:first-child{grid-column:1/-1}}
+.highlights{padding-left:18px;margin:0 0 16px;color:var(--muted)}
+@media(min-width:900px){.project-card:last-child{grid-column:1/-1}}
+.doc-group-label{font-size:20px}
 </style>
 </head>
 <body>
@@ -163,6 +167,20 @@ header.nav{box-shadow:0 2px 14px rgba(20,33,61,.08)}nav.links a{font-weight:600}
     <div class="project-list">
 
       <div class="project-card">
+        <div class="project-top"><div class="project-name">Lighthouse: AI Decision Support (Team Capstone)</div></div>
+        <a class="shot" href="lighthouse.jpg" target="_blank" rel="noopener"><img class="project-shot" src="lighthouse.jpg" alt="Lighthouse reconciled decision packet after department sign-off"></a>
+        <p class="project-desc">A GWU capstone in which four AI agents review retail promotion and inventory decisions, with human sign-off and an audit log. Built by a team of six. My part: the frontend (with a teammate), plus helping acquire and clean the data.</p>
+        <ul class="highlights">
+          <li>Sales, Finance, Operations and Legal agents run in parallel; code computes the numbers and every figure cites its evidence.</li>
+          <li>Department leads sign off when their agent raises a concern, and a named executive makes the final call. Legal cannot be overruled.</li>
+          <li>Team results: all 18 acceptance tests passed, and five usability testers completed 92% of task attempts without help.</li>
+          <li>An academic prototype using public and generated data, not affiliated with Walmart.</li>
+        </ul>
+        <div class="tag-row"><span class="tag">Next.js</span><span class="tag">TypeScript</span><span class="tag">React</span><span class="tag">PostgreSQL</span><span class="tag">AI agents</span><span class="tag">Data cleaning</span></div>
+        <div class="project-links"><a class="project-link" href="https://github.com/WilfredAbbeo/lighthouse" target="_blank" rel="noopener">GitHub</a><a class="project-link" href="https://lighthouse-roan-two.vercel.app/" target="_blank" rel="noopener">Live demo</a><a class="project-link" href="Lighthouse_Deliverable5_Final_Report.pdf" target="_blank" rel="noopener">Final report</a></div>
+      </div>
+
+      <div class="project-card">
         <div class="project-top">
           <div class="project-name">DB-CRUD-Actions</div>
           <div class="project-links">
@@ -217,6 +235,14 @@ header.nav{box-shadow:0 2px 14px rgba(20,33,61,.08)}nav.links a{font-weight:600}
       </div>
 
       <div class="project-card">
+        <div class="project-top"><div class="project-name">Multicloud Strategy for Goldman Sachs</div></div>
+        <a class="shot" href="goldman.png" target="_blank" rel="noopener"><img class="project-shot" src="goldman.png" alt="Multicloud architecture diagram spanning AWS and Google Cloud"></a>
+        <p class="project-desc">A GWU course case study, co-written with Ramza Khurshid, on governing AWS and Google Cloud at a financial firm: architecture, identity and access, data protection, cost ownership and AI oversight. Not affiliated with Goldman Sachs.</p>
+        <div class="tag-row"><span class="tag">AWS</span><span class="tag">Google Cloud</span><span class="tag">IAM</span><span class="tag">Cloud governance</span></div>
+        <div class="project-links"><a class="project-link" href="Building_a_Unified_Multicloud_Strategy_for_GoldmanSachs.pdf" target="_blank" rel="noopener">Read the report</a></div>
+      </div>
+
+      <div class="project-card">
         <div class="project-top">
           <div class="project-name">IoT Network Energy Optimization Pipeline</div>
           <div class="project-links">
@@ -256,7 +282,7 @@ header.nav{box-shadow:0 2px 14px rgba(20,33,61,.08)}nav.links a{font-weight:600}
       <h2 class="section-title">Documents</h2>
     </div>
 
-    <div class="doc-ls"><span class="prompt"></span> // documents</div>
+    
 
     <div class="doc-list">
       <div class="doc-row">
@@ -288,7 +314,7 @@ header.nav{box-shadow:0 2px 14px rgba(20,33,61,.08)}nav.links a{font-weight:600}
       </div>
     </div>
 
-    <div class="doc-group-label">// papers &amp; writing</div>
+    <div class="doc-group-label">Papers &amp; Writing</div>
     <div class="doc-list">
       <!-- Wilfred: this is a repeatable row — copy/paste it for each paper you add -->
       <div class="doc-row">
@@ -320,9 +346,10 @@ header.nav{box-shadow:0 2px 14px rgba(20,33,61,.08)}nav.links a{font-weight:600}
       </div>
     </div>
 
-    <div class="doc-group-label">// project reports</div>
+    <div class="doc-group-label">Project Reports</div>
     <div class="doc-list">
       <!-- Wilfred: this is a repeatable row — copy/paste it for each project write-up you add -->
+      <div class="doc-row"><div class="doc-left"><span class="doc-name">Lighthouse: Capstone Final Report (team)</span></div><div class="doc-actions"><a class="btn" href="Lighthouse_Deliverable5_Final_Report.pdf" target="_blank" rel="noopener">View PDF</a></div></div>
       <div class="doc-row">
         <div class="doc-left">
           <span class="doc-icon">PDF</span>
